@@ -1,0 +1,56 @@
+exp_name: exp1
+dataset: /home/robot3/data/dataset_20241105_22:39:22
+single_frame: false
+debug: true
+depth_scale: 1000
+CLIP: ViT-B/32
+DETECTOR:
+  debug: true
+  detector: detic
+  confidence_threshold: 0.5
+  custom_classes: false
+  classes:
+  - sofa
+  - cushion
+  - table_lamp
+  - stool
+  - vase
+  - drawer
+  - handle
+  - thermostat
+  - knob
+  - wall_socket
+  - book
+  SAM: ''
+LLM:
+  type: GLM-4
+  model: glm-4-0520
+  api_key: d681c86110edc6264420aeebe4df6e7c.qpgmXPXsLPYz2wEz
+PROCESSOR3D:
+  background_classes:
+  - wall
+  - floor
+  - ceiling
+  camera_k:
+  - - 600
+    - 0
+    - 599.5
+  - - 0
+    - 600
+    - 339.5
+  - - 0
+    - 0
+    - 1
+  debug: true
+  phys_bias: 0.0
+  sim_threshold: 1.0
+  run_dbscan: false
+  obj_pcd_max_points: 5000
+  mask_area_threshold: 25
+  mask_conf_threshold: 0.25
+  max_bbox_area_ratio: 0.5
+  min_points_threshold: 16
+  downsample_voxel_size: 0.025
+  dbscan_remove_noise: true
+  dbscan_eps: 0.05
+  dbscan_min_points: 10

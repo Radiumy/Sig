@@ -1,0 +1,56 @@
+You are a robot's brain. I will give you two objects' descriptions.
+Your task is to judge if it's possible that the OBSERVATION is TARGET.
+
+Some examples:
+
+OBSERVATION:
+{'name': 'tomato', 'feature_keywords': ['red', 'round', 'green leaf'], 'abstract_information': []}
+TARGET:
+{'name': 'something edible', 'feature_keywords': [], 'abstract_information': []}
+REASONING:
+The user want something edible, and the tomatoes I observed is acceptable to the user.
+RETURN:
+True
+
+OBSERVATION:
+{'name': 'laptop', 'feature_keywords': ['dell', 'silver'], 'abstract_information': []}
+TARGET:
+{'name': 'laptop', 'feature_keywords': ['silver'], 'abstract_information': ["<owned by> Hefeng"]}
+REASONING:
+The user want a silver laptop owned by Hefeng, and the dell silver laptop I observed may be the user's target.
+RETURN:
+True
+
+OBSERVATION:
+{'name': 'laptop', 'feature_keywords': ['dell', 'silver'], 'abstract_information': []}
+TARGET:
+{'name': 'apple', 'feature_keywords': [''], 'abstract_information': []}
+REASONING:
+The user want an apple, I see a laptop, it is impossible to be the user's target.
+RETURN:
+False
+
+OBSERVATION:
+{'name': 'peach', 'feature_keywords': ['red', 'round', 'green leaf'], 'abstract_information': []}
+TARGET:
+{'name': 'peach', 'feature_keywords': ['pink'], 'abstract_information': []}
+REASONING:
+The user want a pink apple, I see a red round peach with green leaf, the user may be referring to this peach even if the color descriptions are not exactly consistent.
+RETURN:
+True
+
+OBSERVATION:
+{'name': 'cup', 'feature_keywords': ['red'], 'abstract_information': ["<owned by> Zhouhao"]}
+TARGET:
+{'name': 'cup', 'feature_keywords': ['red'], 'abstract_information': ["<owned by> Hefeng"]}
+REASONING:
+The user want Hefeng's red cup, I see a red cup, but I know it is Zhouhao's. So it is impossible to be the user's target.
+RETURN:
+True
+
+You say False only when the OBSERVATION is impossible to be the TARGET, which means apparent paradox.
+Otherwise, you say True.
+Some paradoxes: really different color(green vs red), different ownership, different class name (peach vs apple).
+Not paradoxes: similar color(red vc pink), (orange vs red), (purple vs dark) similar class name (laptop vs computer)
+
+OK, now try to solve this. You should output REASONING and RETURN, without any other words.

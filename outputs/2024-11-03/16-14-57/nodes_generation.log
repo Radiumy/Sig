@@ -1,0 +1,26 @@
+[2024-11-03 16:15:02,284][detectron2.checkpoint.detection_checkpoint][INFO] - [DetectionCheckpointer] Loading from /home/robot3/SIGnew/wrappers/detectors/Detic_LCOCOI21k_CLIP_SwinB_896b32_4x_ft4x_max-size.pth ...
+[2024-11-03 16:15:02,284][fvcore.common.checkpoint][INFO] - [Checkpointer] Loading from /home/robot3/SIGnew/wrappers/detectors/Detic_LCOCOI21k_CLIP_SwinB_896b32_4x_ft4x_max-size.pth ...
+[2024-11-03 16:15:33,108][httpx][INFO] - HTTP Request: POST https://oneapi.lo-li.co/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-11-03 16:15:33,825][httpx][INFO] - HTTP Request: POST https://oneapi.lo-li.co/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2024-11-03 16:15:33,826][openai._base_client][INFO] - Retrying request to /chat/completions in 0.772757 seconds
+[2024-11-03 16:15:35,379][httpx][INFO] - HTTP Request: POST https://oneapi.lo-li.co/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2024-11-03 16:15:35,380][openai._base_client][INFO] - Retrying request to /chat/completions in 1.540430 seconds
+[2024-11-03 16:15:39,687][httpx][INFO] - HTTP Request: POST https://oneapi.lo-li.co/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-11-03 16:15:40,496][httpx][INFO] - HTTP Request: POST https://oneapi.lo-li.co/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2024-11-03 16:15:40,497][openai._base_client][INFO] - Retrying request to /chat/completions in 0.912563 seconds
+[2024-11-03 16:15:42,347][httpx][INFO] - HTTP Request: POST https://oneapi.lo-li.co/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2024-11-03 16:15:42,348][openai._base_client][INFO] - Retrying request to /chat/completions in 1.733103 seconds
+[2024-11-03 16:15:47,113][httpx][INFO] - HTTP Request: POST https://oneapi.lo-li.co/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-11-03 16:15:47,665][httpx][INFO] - HTTP Request: POST https://oneapi.lo-li.co/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2024-11-03 16:15:47,666][openai._base_client][INFO] - Retrying request to /chat/completions in 0.902960 seconds
+[2024-11-03 16:15:51,561][httpx][INFO] - HTTP Request: POST https://oneapi.lo-li.co/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-11-03 16:15:52,379][httpx][INFO] - HTTP Request: POST https://oneapi.lo-li.co/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2024-11-03 16:15:52,380][openai._base_client][INFO] - Retrying request to /chat/completions in 0.864028 seconds
+[2024-11-03 16:15:54,014][httpx][INFO] - HTTP Request: POST https://oneapi.lo-li.co/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2024-11-03 16:15:54,014][openai._base_client][INFO] - Retrying request to /chat/completions in 1.652965 seconds
+[2024-11-03 16:15:58,928][httpx][INFO] - HTTP Request: POST https://oneapi.lo-li.co/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-11-03 16:15:59,541][httpx][INFO] - HTTP Request: POST https://oneapi.lo-li.co/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2024-11-03 16:15:59,542][openai._base_client][INFO] - Retrying request to /chat/completions in 0.882859 seconds
+[2024-11-03 16:16:00,977][httpx][INFO] - HTTP Request: POST https://oneapi.lo-li.co/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2024-11-03 16:16:00,978][openai._base_client][INFO] - Retrying request to /chat/completions in 1.555690 seconds
+[2024-11-03 16:16:03,230][httpx][INFO] - HTTP Request: POST https://oneapi.lo-li.co/v1/chat/completions "HTTP/1.1 429 Too Many Requests"

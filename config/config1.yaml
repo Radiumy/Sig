@@ -1,0 +1,57 @@
+# SIG配置文件
+exp_name: "exp1"  # 实验的名字 如果已经存在了，保存的时候会自动在后面加时间用来区分。结果和配置会全部保存在  数据集/exp/exp_name下
+dataset: "/home/robot3/data/dataset_20241105_23:08:11"  # 数据集路径
+single_frame: !!bool False # 是单帧，还是多帧
+debug: &global_debug !!bool True  # 若开启Debug，会展示识别结果（按下键盘任意键跳过）和点云，以及每一帧之后的点云拼接结果。
+depth_scale: 1000  # depth_image的值除以该数之后，单位可以变成米（若用concepts graphs带的replica数据集，该值为6553.5）
+CLIP: "ViT-B/32"  # CLIP模型的ViT规模
+
+DETECTOR:
+  debug: *global_debug  # 引用全局 debug 值
+  detector: "detic"  # 检测器的类型
+  confidence_threshold: 0.5 # 置信度阈值
+  custom_classes: !!bool False  # 是否用你自定义的词汇表，否则用模型默认的词汇表，例如detic默认用的是livs
+  classes: [ 'sofa','cushion','table_lamp','stool','vase','drawer','handle','thermostat','knob','wall_socket','book'] # 你希望自定义开放词汇检测器检测哪些物品, 仅在上面true时生效
+  SAM: ""  # SAM的类型。如果检测器用的是Detic这种自带分割的，这一项就不会对代码执行产生影响
+
+LLM:
+  # 如果用GPT，需要以下四个配置
+  # type: "GPT-4o"
+  # model: "gpt-4o-2024-05-13"
+  # api_key: "sk-zwDE0esLqJIdNhf746D99c5e4b9f48889c836a01BcBb902f"
+  # base_url: "https://oneapi.lo-li.co/v1"
+
+  # 如果用GLM，需要以下三个配置。用的时候把上头的注释掉
+  type: "GLM-4"
+  model: "glm-4-0520"
+  # api_key: "80496317091bd66a9e744b1f4a5632c0.6n7PwLi87SU1i0YS"
+  api_key: "d681c86110edc6264420aeebe4df6e7c.qpgmXPXsLPYz2wEz"
+
+PROCESSOR3D:  # 下面是关于3D处理的各种参数，和concept graphs保持一致。包括滤波，过滤超小或超大物体，以及association的参数
+  background_classes: ["wall", "floor", "ceiling"]  # 不予考虑的背景类别
+  camera_k: [ [ 600,0,599.5 ],
+              [ 0,600,339.5 ],
+              [ 0,0,1 ] ]  # 相机内参
+
+  debug: *global_debug  # 引用全局 debug 值
+
+  # 计算相似度的参数
+  phys_bias: 0.0
+  sim_threshold: 1.0
+
+  run_dbscan: False
+
+  obj_pcd_max_points: 5000 # Determines the maximum point count for object point clouds; exceeding this triggers downsampling to approx max points. Set to -1 to disable.
+
+
+  mask_area_threshold: 25 # mask像素量小于此值的检测，将被忽略
+  mask_conf_threshold: 0.25 # 检测置信度小于此值的，将被忽略
+  max_bbox_area_ratio: 0.5 # bbox2d大于屏幕的这个比例的识别，会被忽略
+  min_points_threshold: 16 # 采样得到的点数量小于此值的，会被忽略
+
+  # point cloud processing
+  downsample_voxel_size: 0.025  # 点云下采样的体素体积
+  dbscan_remove_noise: !!bool True  # 采用dbscan对点云去噪
+  dbscan_eps: 0.05
+  dbscan_min_points: 10
+

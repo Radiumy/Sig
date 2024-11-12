@@ -1,0 +1,9 @@
+[2024-11-03 16:46:10,900][detectron2.checkpoint.detection_checkpoint][INFO] - [DetectionCheckpointer] Loading from /home/robot3/SIGnew/wrappers/detectors/Detic_LCOCOI21k_CLIP_SwinB_896b32_4x_ft4x_max-size.pth ...
+[2024-11-03 16:46:10,901][fvcore.common.checkpoint][INFO] - [Checkpointer] Loading from /home/robot3/SIGnew/wrappers/detectors/Detic_LCOCOI21k_CLIP_SwinB_896b32_4x_ft4x_max-size.pth ...
+[2024-11-03 16:46:39,319][httpx][INFO] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2024-11-03 16:46:39,320][zhipuai.core._http_client][INFO] - Retrying request to /chat/completions in 0.923280 seconds
+[2024-11-03 16:46:40,287][httpx][INFO] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2024-11-03 16:46:40,288][zhipuai.core._http_client][INFO] - Retrying request to /chat/completions in 1.839540 seconds
+[2024-11-03 16:46:42,174][httpx][INFO] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2024-11-03 16:46:42,174][zhipuai.core._http_client][INFO] - Retrying request to /chat/completions in 3.470129 seconds
+[2024-11-03 16:46:45,690][httpx][INFO] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 429 Too Many Requests"
